@@ -11,7 +11,7 @@ import org.dynamisengine.light.api.scene.MeshDesc;
 import org.dynamisengine.light.impl.common.mesh.MeshForgeAssetService;
 import org.dynamisengine.light.impl.common.mesh.MeshLoadException;
 import org.dynamisengine.light.impl.common.mesh.MeshLoadResult;
-import org.dynamisengine.meshforge.gpu.RuntimeGeometryPayload;
+import org.dynamisengine.meshforge.runtime.RuntimeGeometryPayload;
 import org.dynamisengine.meshforge.pack.layout.VertexLayout;
 
 /**

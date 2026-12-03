@@ -84,22 +84,22 @@
     <dependency>
       <groupId>org.dynamisengine</groupId>
       <artifactId>meshforge</artifactId>
-      <version>1.1.0</version>
+      <version>1.2.0</version>
     </dependency>
     <dependency>
       <groupId>org.dynamisengine</groupId>
       <artifactId>meshforge-loader</artifactId>
-      <version>1.1.0</version>
+      <version>1.2.0</version>
     </dependency>
     <dependency>
       <groupId>org.dynamisengine</groupId>
       <artifactId>meshforge-mgi</artifactId>
-      <version>1.1.0</version>
+      <version>1.2.0</version>
     </dependency>
     <dependency>
       <groupId>org.dynamisengine</groupId>
-      <artifactId>meshforge-dynamisgpu</artifactId>
-      <version>1.1.0</version>
+      <artifactId>meshforge-runtime</artifactId>
+      <version>1.2.0</version>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>

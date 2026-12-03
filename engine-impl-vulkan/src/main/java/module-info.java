@@ -3,8 +3,9 @@ module org.dynamisengine.light.impl.vulkan {
     requires org.dynamisengine.light.spi;
     requires org.dynamisengine.light.impl.common;
     requires org.dynamisengine.animis.runtime;
-    requires meshforge;
-    requires meshforge.loader;
+    requires org.dynamisengine.meshforge;
+    requires org.dynamisengine.meshforge.loader;
+    requires org.dynamisengine.meshforge.runtime;
     requires dynamis.gpu.api;
     requires dynamis.gpu.vulkan;
     requires org.dynamisvfx.api;

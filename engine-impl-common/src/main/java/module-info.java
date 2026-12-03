@@ -27,10 +27,10 @@ module org.dynamisengine.light.impl.common {
     requires org.lwjgl;
     requires org.lwjgl.ktx;
     requires com.github.luben.zstd_jni;
-    requires meshforge;
-    requires meshforge.loader;
-    requires meshforge.mgi;
-    requires meshforge.dynamisgpu;
+    requires org.dynamisengine.meshforge;
+    requires org.dynamisengine.meshforge.loader;
+    requires org.dynamisengine.meshforge.mgi;
+    requires org.dynamisengine.meshforge.runtime;
 
     uses org.dynamisengine.light.impl.common.upscale.ExternalUpscalerBridge;
     uses org.dynamisengine.light.impl.common.upscale.VendorUpscalerSdkProvider;

@@ -1,7 +1,7 @@
 package org.dynamisengine.light.impl.common.mesh;
 
-import org.dynamisengine.meshforge.gpu.GpuGeometryUploadPlan;
-import org.dynamisengine.meshforge.gpu.RuntimeGeometryPayload;
+import org.dynamisengine.meshforge.runtime.GpuGeometryUploadPlan;
+import org.dynamisengine.meshforge.runtime.RuntimeGeometryPayload;
 
 /**
  * Result of loading a mesh through {@link MeshForgeAssetService}.

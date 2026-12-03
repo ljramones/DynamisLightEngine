@@ -8,8 +8,8 @@ module org.dynamisengine.light.impl.opengl {
     requires org.lwjgl.stb;
     requires com.fasterxml.jackson.databind;
     requires java.desktop;
-    requires meshforge;
-    requires meshforge.dynamisgpu;
+    requires org.dynamisengine.meshforge;
+    requires org.dynamisengine.meshforge.runtime;
     requires org.dynamisengine.debug.api;
     requires org.dynamisengine.ui.api;
     requires org.dynamisengine.ui.core;
